@@ -10,16 +10,16 @@ Este programa classifica heróis em diferentes níveis com base na quantidade de
 
 Criar um sistema que recebe o nome e a quantidade de XP de um herói e retorna sua classificação de nível de acordo com as seguintes regras:
 
-| XP | Nível |
-|---|---|
-| Menor que 1.000 | Ferro |
-| 1.001 a 2.000 | Bronze |
-| 2.001 a 5.000 | Prata |
-| 5.001 a 7.000 | Ouro |
-| 7.001 a 8.000 | Platina |
-| 8.001 a 9.000 | Ascendente |
-| 9.001 a 10.000 | Imortal |
-| 10.001 ou mais | Radiante |
+| XP              | Nível      |
+| --------------- | ---------- |
+| Menor que 1.000 | Ferro      |
+| 1.001 a 2.000   | Bronze     |
+| 2.001 a 5.000   | Prata      |
+| 5.001 a 7.000   | Ouro       |
+| 7.001 a 8.000   | Platina    |
+| 8.001 a 9.000   | Ascendente |
+| 9.001 a 10.000  | Imortal    |
+| 10.001 ou mais  | Radiante   |
 
 ## 🛠️ Tecnologias Utilizadas
 
@@ -43,21 +43,25 @@ Criar um sistema que recebe o nome e a quantidade de XP de um herói e retorna s
 ### Passos
 
 1. Clone o repositório:
+
 ```bash
 git clone https://github.com/GleristonCastro/dio-classificador-nivel-de-heroi.git
 ```
 
 2. Navegue até o diretório do projeto:
+
 ```bash
 cd dio-classificador-nivel-de-heroi
 ```
 
 3. Execute o programa:
+
 ```bash
 dotnet run
 ```
 
 Ou compile primeiro e depois execute:
+
 ```bash
 dotnet build
 dotnet run
@@ -97,6 +101,7 @@ Programa finalizado. Pressione qualquer tecla para sair...
 ## 🎓 Aprendizados
 
 Este projeto reforça conceitos fundamentais de programação:
+
 - Tomada de decisões baseada em condições múltiplas
 - Controle de fluxo com estruturas condicionais
 - Uso de laços de repetição para melhorar a experiência do usuário
